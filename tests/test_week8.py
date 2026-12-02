@@ -1,9 +1,8 @@
-
 from week8_buggy import format_summary, get_total, is_over_limit
 
 
 def test_get_total_correct():
-    recs = [{'amount': 100}, {'amount': 200}]
+    recs = [{"amount": 100}, {"amount": 200}]
     assert get_total(recs) == 300
 
 
@@ -21,5 +20,5 @@ def test_is_over_limit_boundary():
 
 def test_format_summary():
     result = format_summary(1234.56, 3)
-    assert '1234.56' in result
-    assert '3' in result
+    assert "1234.56" in result
+    assert "3" in result
